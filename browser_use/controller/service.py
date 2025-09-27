@@ -502,6 +502,7 @@ class Controller:
 
 		try:
 			for action_name, params in action.model_dump(exclude_unset=True).items():
+				breakpoint()
 				if params is not None:
 					with Laminar.start_as_current_span(
 						name=action_name,
